@@ -30,8 +30,24 @@ php/
 └── ...
 ```
 
-- One file per kata, named after the kata title in kebab-case.
+- One file per kata.
 - Each file contains a link to the kata in a comment at the top. The problem statements are not copied here.
+
+### File naming
+
+Files are named after the kata title in kebab-case, which matches the kata's slug on Codewars:
+
+- lowercase only;
+- spaces and separators (` - `, `_`, `/`) become a single hyphen;
+- punctuation (`,` `!` `?` `.` `'` `:` …) is removed;
+- accented letters lose their accents (`é` → `e`);
+- numbers are kept;
+- the extension is the language's usual one (`.php`, `.py`, `.js`…).
+
+| Kata title | Kyu | File |
+|---|---|---|
+| Function 1 - hello world | 8 | `php/8-kyu/function-1-hello-world.php` |
+| Hello, Name or World! | 8 | `php/8-kyu/hello-name-or-world.php` |
 
 ## Environment
 
