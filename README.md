@@ -37,6 +37,20 @@ php/
 
 - **PHP**: solutions target PHP 8 and use `declare(strict_types=1);`.
 
+## Commit conventions
+
+Commits follow [Conventional Commits](https://www.conventionalcommits.org): `type(scope): description`, in the imperative mood, lowercase, with no trailing period.
+
+For solutions, the scope matches the folder path (`<language>/<kyu>`):
+
+| Type | Use | Example |
+|---|---|---|
+| `feat` | New solution | `feat(php/8-kyu): solve 'Function 1 - hello world'` |
+| `refactor` | Improved solution | `refactor(php/8-kyu): simplify 'Function 1 - hello world'` |
+| `fix` | Corrected solution | `fix(php/7-kyu): handle empty string in 'Vowel Count'` |
+| `docs` | README and documentation | `docs: update structure section` |
+| `chore` | Maintenance, config, license | `chore: add MIT license` |
+
 ## Disclaimer
 
 This repository is not affiliated with or endorsed by Codewars. The kata belong to their respective authors. Only the solutions are mine.
